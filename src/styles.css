@@ -1,0 +1,38 @@
+:root{
+  --bg:#0b1220; --panel:#111a2b; --muted:#8aa0c2; --text:#e9f0ff; --brand:#66b2ff; --accent:#ffd166; --ok:#7ae582; --warn:#ffb703;
+  --border:#22304a;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+
+.app-shell{display:grid;grid-template-columns:260px 1fr;grid-template-rows:100vh}
+
+.sidebar{background:var(--panel);border-right:1px solid var(--border);padding:18px;display:flex;flex-direction:column;gap:16px}
+.brand{font-weight:800;font-size:20px;color:var(--brand);letter-spacing:.4px}
+.nav{display:flex;flex-direction:column;gap:6px;overflow:auto}
+.nav-link{padding:10px 12px;border-radius:10px;color:var(--muted);text-decoration:none;border:1px solid transparent}
+.nav-link:hover{background:#0e1626;color:#cfe2ff;border-color:#1e2a43}
+.nav-link--active{background:#0e223d;color:#fff;border-color:#2a3c60}
+
+.main{display:flex;flex-direction:column;min-width:0}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#0f182a,#0c1423)}
+.topbar-title{margin:0;font-size:18px}
+.btn{background:#1a2740;border:1px solid #26395f;color:#cfe2ff;padding:8px 12px;border-radius:10px;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn-primary{background:var(--brand);border-color:#5aa9f8;color:#0a0f1c}
+
+.content{padding:18px;display:grid;gap:18px}
+.grid{display:grid;gap:18px}
+.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px}
+.card h2{margin:0 0 8px}
+.kpi{font-size:28px;font-weight:800}
+.sub{color:var(--muted);font-size:13px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.input, .select, textarea{background:#0d172a;border:1px solid #223455;color:#e9f0ff;border-radius:10px;padding:10px 12px}
+textarea{min-height:120px;width:100%;resize:vertical}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid var(--border);padding:10px 8px;text-align:left}
+.badge{padding:4px 8px;border-radius:999px;background:#15233b;border:1px solid #23385d;color:#cfe2ff;font-size:12px}
